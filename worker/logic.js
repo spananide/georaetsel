@@ -14,7 +14,8 @@ export const GAMES = [
   'wabe',
   'vierer',
   'tiefsee',
-  'kippe'
+  'kippe',
+  'metas'
 ];
 
 export function cleanName(s) {
